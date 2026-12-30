@@ -38,13 +38,11 @@ day, and from **Settings → App updates → Check now**.
 - The app checks the SHA-256 hash, package name and version code before install.
 - Android then shows its own install popup. The user taps **Install**.
 
-The expected SHA-256 comes from GitHub's asset digest, or from a `<apk-name>.sha256` asset next to
-the APK. Keep the APK asset name ending in `.apk`.
+The expected SHA-256 comes from GitHub's asset digest. Keep the APK asset name ending in `.apk`.
 
 ## Release notes
 
-Each release body lists the changes. A copy of the notes is also attached as
-`release-notes-<version>.md`.
+Each release body lists the changes.
 
 ## Privacy
 
