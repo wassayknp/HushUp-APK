@@ -13,6 +13,7 @@ Open the [latest release](https://github.com/wassayknp/HushUp-APK/releases/lates
 
 | Version | APK | SHA-256 |
 | --- | --- | --- |
+| 3.16.0 | [HushUp-3.16.0-release.apk](https://github.com/wassayknp/HushUp-APK/releases/download/v3.16.0/HushUp-3.16.0-release.apk) | `d12734749ee22e61763e5527b487e07bd757fa8a8058be0f89b762cb514af596` |
 | 3.15.2 | [HushUp-3.15.2-release.apk](https://github.com/wassayknp/HushUp-APK/releases/download/v3.15.2/HushUp-3.15.2-release.apk) | `b08fee65526a54700749c7fedd813ccc69f59e7045fd5a526a3fdc7f8fdd5906` |
 | 3.15.1 | [HushUp-3.15.1-release.apk](https://github.com/wassayknp/HushUp-APK/releases/download/v3.15.1/HushUp-3.15.1-release.apk) | `81e9b856d1e51b9a606b4ac962e5b6f21d1aa0e367462e3ddef9d71e2bf992d8` |
 | 3.15.0 | [HushUp-3.15.0-release.apk](https://github.com/wassayknp/HushUp-APK/releases/download/v3.15.0/HushUp-3.15.0-release.apk) | `d357fe237055505a1810e6ae23c3687a1361509a87c9cc99ae6f78d55c6a8547` |
@@ -43,7 +44,7 @@ Open the [latest release](https://github.com/wassayknp/HushUp-APK/releases/lates
 Check the file hash before install (optional):
 
 ```bash
-sha256sum HushUp-3.15.2-release.apk
+sha256sum HushUp-3.16.0-release.apk
 ```
 
 ## In-app updates
